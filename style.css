@@ -1,0 +1,32 @@
+ * {box-sizing: border-box;
+margin: 0;}
+ 
+ table { width: 100%;
+
+height: 100vh;}
+ td { width: 5%;
+ height: 8%;}
+.elemento { border: solid;}
+
+.Gases-nobres{ background-color: #2596be;}
+.não-metais{ background-color: #d2d366;}
+.Halogenio{ background-color:  #a7dff3;}
+.metal-alcalino{ background-color:  #f5c95e;}
+.metais-transição{ background-color:  #f2b0b0;}
+.metal-alcalino-terroso {background-color: #efe55b;}
+.outros-metais { background-color:  #a2c6d2;}
+.Semimetais { background-color: #66c4bc;}
+.actinídios { background-color: #eed9e9;}
+.Lantanídeos {background-color: #97d7e1;}
+
+.caixa{
+    display: flex;
+    align-items: center;
+}
+
+.box{
+    width: 25px;
+    height: 20px;
+    margin-right: 6px;
+    border: 1px black;
+}
